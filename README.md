@@ -51,7 +51,7 @@ Logistic Regression achieved the best overall performance on the held-out test d
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vermasparshika02/Phishing-Email-Detection.git
 ```
 
 Install dependencies:
